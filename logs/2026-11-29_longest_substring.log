@@ -1,0 +1,14 @@
+date: 2026-11-29
+problem: longest_substring
+model: default
+source: automation
+status: finished
+
+难度: medium
+
+解题思路：滑动窗口 + 集合/映射记录窗口内字符，右扩左缩直至无重复。
+
+时间复杂度：O(n)。
+空间复杂度：O(min(n, 字符集大小))。
+
+本地测试：python3 solutions/longest_substring.py — 通过。
