@@ -1,0 +1,14 @@
+date: 2026-11-29
+problem: two_sum
+model: default
+source: automation
+status: finished
+
+难度: easy
+
+解题思路：一次遍历 nums，用哈希表记录「值 -> 下标」；对每个 num 检查 target-num 是否已在表中。
+
+时间复杂度：O(n)。
+空间复杂度：O(n)，哈希表存储。
+
+本地测试：python3 solutions/two_sum.py — 通过。

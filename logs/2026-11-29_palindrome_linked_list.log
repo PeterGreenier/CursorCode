@@ -1,0 +1,14 @@
+date: 2026-11-29
+problem: palindrome_linked_list
+model: default
+source: automation
+status: finished
+
+难度: easy
+
+解题思路：快慢指针找到中点，反转后半段，再与前半段逐节点比较是否相等；比较完可恢复链表（本题测试未要求恢复）。
+
+时间复杂度：O(n)，单次遍历找中点、反转与比较各 O(n)。
+空间复杂度：O(1)，仅使用常数个指针。
+
+本地测试：python3 solutions/palindrome_linked_list.py — 通过。
