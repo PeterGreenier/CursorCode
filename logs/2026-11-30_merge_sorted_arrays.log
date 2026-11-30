@@ -1,0 +1,9 @@
+date: 2026-11-30
+problem: merge_sorted_arrays
+model: default
+source: automation
+status: finished
+
+从 nums1 末尾与 nums2 末尾双指针倒序填入较大者，避免覆盖 nums1 未处理元素；若 nums2 仍有剩余则拷入前缀。
+
+时间 O(m+n)，空间 O(1)。main 测试通过。

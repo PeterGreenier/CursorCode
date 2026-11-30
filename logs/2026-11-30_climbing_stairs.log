@@ -1,0 +1,9 @@
+date: 2026-11-30
+problem: climbing_stairs
+model: default
+source: automation
+status: finished
+
+DP：dp[i] = dp[i-1] + dp[i-2]，可压缩为两个变量滚动。
+
+时间 O(n)，空间 O(1)。main 测试通过。

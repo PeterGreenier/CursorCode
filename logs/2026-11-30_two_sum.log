@@ -1,0 +1,15 @@
+date: 2026-11-30
+problem: two_sum
+model: default
+source: automation
+status: finished
+
+解题说明：
+- 使用哈希表一次遍历：对每个 nums[i]，查找 complement = target - nums[i] 是否已出现过。
+- 若命中则返回 [seen[complement], i]；否则将 (nums[i], i) 存入表。
+
+复杂度：
+- 时间 O(n)：每个元素至多入表、查表各一次。
+- 空间 O(n)：最坏情况下哈希表存储 n 个键。
+
+测试：solutions/two_sum.py 中 main 块全部通过。

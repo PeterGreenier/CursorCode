@@ -1,0 +1,9 @@
+date: 2026-11-30
+problem: max_subarray
+model: default
+source: automation
+status: finished
+
+Kadane：维护以当前元素结尾的最大子数组和 cur 与全局 max_sum，负数累积时归零重启。
+
+时间 O(n)，空间 O(1)。main 测试通过。
