@@ -1,0 +1,15 @@
+date: 2026-11-30
+problem: valid_parentheses
+model: default
+source: automation
+status: finished
+
+解题说明：
+- 栈匹配：左括号入栈；右括号时检查栈顶是否为对应左括号，否则返回 False。
+- 遍历结束栈必须为空，否则有未闭合左括号。
+
+复杂度：
+- 时间 O(n)。
+- 空间 O(n)：栈深度最坏为 n。
+
+测试：多种嵌套、错误顺序、空串等用例，main 块全部通过。

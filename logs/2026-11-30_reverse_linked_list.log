@@ -1,0 +1,15 @@
+date: 2026-11-30
+problem: reverse_linked_list
+model: default
+source: automation
+status: finished
+
+解题说明：
+- 迭代三指针：prev、curr、next_node。每次将 curr.next 指向 prev，再整体前移。
+- 遍历结束后 prev 即为新链表头；空链表直接返回 None。
+
+复杂度：
+- 时间 O(n)：每个节点处理一次。
+- 空间 O(1)：仅使用常数个指针。
+
+测试：含多节点、单节点、空链表及重复值用例，main 块全部通过。
