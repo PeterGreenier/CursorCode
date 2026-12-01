@@ -1,0 +1,10 @@
+date: 2026-12-01
+problem: valid_parentheses
+model: default
+source: automation
+status: finished
+
+解题说明：用栈保存左括号；遇到右括号时弹出匹配，栈空或不匹配则 false。
+
+时间复杂度：O(n)。
+空间复杂度：O(n) 最坏情况下栈深度。

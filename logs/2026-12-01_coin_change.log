@@ -1,0 +1,10 @@
+date: 2026-12-01
+problem: coin_change
+model: default
+source: automation
+status: finished
+
+解题说明：完全背包 DP，dp[amt] 为凑出 amt 的最少硬币数，对每个面额正向更新。
+
+时间复杂度：O(amount * len(coins))。
+空间复杂度：O(amount)。
