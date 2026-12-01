@@ -1,0 +1,10 @@
+date: 2026-12-01
+problem: binary_search
+model: default
+source: automation
+status: finished
+
+解题说明：在闭区间 [left, right] 上二分，mid 与 target 比较后收缩边界，含边界与空数组测试。
+
+时间复杂度：O(log n)。
+空间复杂度：O(1)。

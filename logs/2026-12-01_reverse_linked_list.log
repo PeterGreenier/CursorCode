@@ -1,0 +1,10 @@
+date: 2026-12-01
+problem: reverse_linked_list
+model: default
+source: automation
+status: finished
+
+解题说明：迭代维护 prev/curr 指针，将当前节点 next 指向前驱，单向遍历一次即可完成反转。
+
+时间复杂度：O(n)，n 为链表长度。
+空间复杂度：O(1)，仅使用常数个指针。
