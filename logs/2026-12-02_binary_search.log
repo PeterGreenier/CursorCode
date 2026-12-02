@@ -1,0 +1,11 @@
+date: 2026-12-02
+problem: binary_search
+model: default
+source: automation
+status: finished
+
+二分查找：在闭区间 [left, right] 上循环，中点 mid 与 target 比较后收缩一半区间。
+使用 `mid = left + (right - left) // 2` 避免加法溢出。
+
+时间复杂度 O(log n)，空间复杂度 O(1)。
+已通过空数组、单元素、首尾命中等边界测试。

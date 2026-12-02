@@ -1,0 +1,37 @@
+{
+  "runs": [
+    {
+      "date": "2026-12-02",
+      "problem_id": "valid_parentheses",
+      "title": "有效的括号",
+      "model": "default",
+      "source": "automation",
+      "status": "finished",
+      "started_at": "2026-12-02T10:04:35+00:00",
+      "finished_at": "2026-12-02T10:05:10+00:00",
+      "log_file": "logs/2026-12-02_valid_parentheses.log"
+    },
+    {
+      "date": "2026-12-02",
+      "problem_id": "binary_search",
+      "title": "二分查找",
+      "model": "default",
+      "source": "automation",
+      "status": "finished",
+      "started_at": "2026-12-02T10:05:11+00:00",
+      "finished_at": "2026-12-02T10:05:45+00:00",
+      "log_file": "logs/2026-12-02_binary_search.log"
+    },
+    {
+      "date": "2026-12-02",
+      "problem_id": "merge_sorted_arrays",
+      "title": "合并两个有序数组",
+      "model": "default",
+      "source": "automation",
+      "status": "finished",
+      "started_at": "2026-12-02T10:05:46+00:00",
+      "finished_at": "2026-12-02T10:06:20+00:00",
+      "log_file": "logs/2026-12-02_merge_sorted_arrays.log"
+    }
+  ]
+}
