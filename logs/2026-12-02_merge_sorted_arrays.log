@@ -1,0 +1,11 @@
+date: 2026-12-02
+problem: merge_sorted_arrays
+model: default
+source: automation
+status: finished
+
+合并两个有序数组（LeetCode 88）：从 nums1 尾部双指针填入较大元素，避免覆盖未读数据。
+nums2 若有剩余则拷入 nums1 前部；nums1 剩余已在正确位置。
+
+时间复杂度 O(m + n)，空间复杂度 O(1)（原地）。
+已通过经典示例与 nums2 全大于 nums1 等情况测试。

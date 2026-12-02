@@ -1,0 +1,11 @@
+date: 2026-12-02
+problem: valid_parentheses
+model: default
+source: automation
+status: finished
+
+有效的括号（LeetCode 20）：用栈扫描字符串，左括号入栈，右括号与栈顶配对。
+维护右括号到左括号的映射表，栈顶不匹配或最终栈非空则无效。
+
+时间复杂度 O(n)，空间复杂度 O(n)（栈最多存 n/2 个字符）。
+已通过 `solutions/valid_parentheses.py` 中 __main__ 测试。
