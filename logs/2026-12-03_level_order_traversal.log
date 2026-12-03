@@ -1,0 +1,9 @@
+date: 2026-12-03
+problem: level_order_traversal
+model: default
+source: automation
+status: finished
+
+解题：队列 BFS，按层收集节点值。
+时间复杂度 O(n)，空间复杂度 O(n)（队列最坏一层满）。
+已通过多叉与单节点树测试。

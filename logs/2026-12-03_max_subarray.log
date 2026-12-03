@@ -1,0 +1,9 @@
+date: 2026-12-03
+problem: max_subarray
+model: default
+source: automation
+status: finished
+
+解题：Kadane 算法，维护以当前位置结尾的最大子数组和 current_sum 与全局 max_sum。
+时间复杂度 O(n)，空间复杂度 O(1)。
+已通过正负混合、全负、前缀为负等测试。

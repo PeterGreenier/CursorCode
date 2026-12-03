@@ -1,0 +1,9 @@
+date: 2026-12-03
+problem: longest_substring
+model: default
+source: automation
+status: finished
+
+解题：滑动窗口 + 字符上次出现位置（或集合），遇重复收缩左边界。
+时间复杂度 O(n)，空间复杂度 O(min(n, |字符集|))。
+已通过含重复字符与空串边界测试。
