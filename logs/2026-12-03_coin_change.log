@@ -1,0 +1,9 @@
+date: 2026-12-03
+problem: coin_change
+model: default
+source: automation
+status: finished
+
+解题：完全背包 DP，dp[a]=min(dp[a], dp[a-c]+1) 对每枚硬币。
+时间复杂度 O(amount * len(coins))，空间复杂度 O(amount)。
+已通过无法凑齐与多面额组合测试。

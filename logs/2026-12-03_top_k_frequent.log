@@ -1,0 +1,9 @@
+date: 2026-12-03
+problem: top_k_frequent
+model: default
+source: automation
+status: finished
+
+解题：Counter 统计频次，用最小堆维护 size=k 的 (freq, num) 或桶排序。
+堆实现时间 O(n log k)，空间 O(n)。
+已通过 k=1 与 k 等于不同元素数等测试。

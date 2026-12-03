@@ -1,0 +1,9 @@
+date: 2026-12-03
+problem: merge_sorted_arrays
+model: default
+source: automation
+status: finished
+
+解题：三指针从数组尾部向前合并，避免覆盖 nums1 未处理元素；nums2 剩余则拷到前端。
+时间复杂度 O(m+n)，空间复杂度 O(1)。
+已通过 LeetCode 示例与 nums2 全大于 nums1 的用例测试。
