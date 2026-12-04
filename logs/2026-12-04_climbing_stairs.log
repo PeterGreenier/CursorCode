@@ -1,0 +1,14 @@
+date: 2026-12-04
+problem: climbing_stairs
+model: default
+source: automation
+status: finished
+
+解题说明：
+动态规划：到达第 i 阶的最后一步可从 i-1 爬 1 阶或从 i-2 爬 2 阶，故 dp[i] = dp[i-1] + dp[i-2]，等价于斐波那契。边界 dp[1]=1、dp[2]=2，自底向上填表至 n。
+
+复杂度分析：
+- 时间复杂度：O(n)。
+- 空间复杂度：O(n)（可优化为 O(1) 只保留前两态，当前实现使用长度为 n+1 的数组）。
+
+测试：运行 solutions/climbing_stairs.py，n=1..10 等用例全部通过。
