@@ -1,0 +1,11 @@
+date: 2026-12-05
+problem: max_subarray
+model: default
+source: automation
+status: finished
+
+解题说明：
+使用 Kadane 算法线性扫描数组，维护以当前元素结尾的最大子数组和 current_sum，并与全局 max_sum 比较更新。
+
+时间复杂度：O(n)，单次遍历。
+空间复杂度：O(1)，仅常数额外变量。

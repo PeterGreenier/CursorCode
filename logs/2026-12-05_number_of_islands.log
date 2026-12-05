@@ -1,0 +1,11 @@
+date: 2026-12-05
+problem: number_of_islands
+model: default
+source: automation
+status: finished
+
+解题说明：
+遍历网格遇 '1' 则计数并 DFS 四向淹没连通陆地（置 '0'）。
+
+时间复杂度：O(m*n)。
+空间复杂度：O(m*n) 最坏递归栈。
