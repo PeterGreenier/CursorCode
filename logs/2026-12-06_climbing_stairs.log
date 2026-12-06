@@ -1,0 +1,11 @@
+date: 2026-12-06
+problem: climbing_stairs
+model: default
+source: automation
+status: finished
+
+爬楼梯 — 解题说明
+
+DP 斐波那契：dp[i]=dp[i-1]+dp[i-2]。时间 O(n)，空间 O(n)（可压缩 O(1)）。
+
+本地测试：`python3 solutions/climbing_stairs.py` 全部通过。

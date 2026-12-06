@@ -1,0 +1,11 @@
+date: 2026-12-06
+problem: lru_cache
+model: default
+source: automation
+status: finished
+
+LRU 缓存 — 解题说明
+
+OrderedDict：get/put 时 move_to_end，满则 popitem(last=False)。均摊 O(1)。
+
+本地测试：`python3 solutions/lru_cache.py` 全部通过。
