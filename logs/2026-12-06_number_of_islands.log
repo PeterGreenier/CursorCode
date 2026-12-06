@@ -1,0 +1,11 @@
+date: 2026-12-06
+problem: number_of_islands
+model: default
+source: automation
+status: finished
+
+岛屿数量 — 解题说明
+
+DFS 四向淹没陆地并计数连通块。时间 O(m×n)，空间 O(m×n) 最坏递归栈。
+
+本地测试：`python3 solutions/number_of_islands.py` 全部通过。
