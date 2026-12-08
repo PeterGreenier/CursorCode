@@ -1,0 +1,13 @@
+date: 2026-12-08
+problem: coin_change
+model: default
+source: automation
+status: finished
+
+解题说明：
+完全背包求最小硬币数的经典 DP。定义 dp[i] 为凑成金额 i 的最少硬币数，初始化 dp[0]=0，其余为无穷大。对每个金额 i 枚举每种 coin，若 coin<=i 则转移 dp[i]=min(dp[i], dp[i-coin]+1)。无法凑成时 dp[amount] 仍为 inf，返回 -1。
+
+时间复杂度：O(amount * len(coins))。
+空间复杂度：O(amount)，一维 DP 数组。
+
+实现文件：solutions/coin_change.py，含 LeetCode 示例与边界用例测试，均已通过。

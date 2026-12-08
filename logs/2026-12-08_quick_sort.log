@@ -1,0 +1,13 @@
+date: 2026-12-08
+problem: quick_sort
+model: default
+source: automation
+status: finished
+
+解题说明：
+原地快速排序，采用 Lomuto 分区：以区间最后一个元素为枢轴，双指针将区间划分为「<= pivot」与「> pivot」，枢轴落位后递归排序左右子区间。对外提供 quick_sort_inplace(arr) 入口。
+
+平均时间复杂度：O(n log n)；最坏 O(n²)（本实现未做随机枢轴，有序输入可能退化，测试中已覆盖有序/逆序）。
+空间复杂度：O(log n) 递归栈（平均）；分区本身 O(1) 额外空间。
+
+实现文件：solutions/quick_sort.py，固定用例与随机种子 2026 的多规模随机测试均已通过。
