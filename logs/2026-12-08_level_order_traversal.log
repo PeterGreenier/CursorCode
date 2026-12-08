@@ -1,0 +1,13 @@
+date: 2026-12-08
+problem: level_order_traversal
+model: default
+source: automation
+status: finished
+
+解题说明：
+使用 BFS 与队列逐层遍历。每轮循环开始时记录当前队列长度 level_size，只处理这一批节点，将节点值写入当前层列表，并把非空子节点入队，从而得到按层分组的结果。
+
+时间复杂度：O(n)，每个节点入队、出队各一次。
+空间复杂度：O(n)，队列在最宽一层可能容纳约 n/2 个节点；输出结果另占 O(n)。
+
+实现文件：solutions/level_order_traversal.py，内置示例与空树测试均已通过。
