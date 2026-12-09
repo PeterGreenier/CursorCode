@@ -1,0 +1,9 @@
+date: 2026-12-09
+problem: top_k_frequent
+model: default
+source: automation
+status: finished
+
+前 K 个高频元素（LeetCode 347）：先统计频次，再用最小堆维护 size 为 k 的 (频次, 元素) 对；或桶排序将频次作为桶下标。堆解法适合通用 k。
+
+堆解法时间复杂度 O(n log k)，空间 O(n)；桶排序可达 O(n)。

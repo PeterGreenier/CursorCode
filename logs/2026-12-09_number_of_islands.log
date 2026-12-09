@@ -1,0 +1,9 @@
+date: 2026-12-09
+problem: number_of_islands
+model: default
+source: automation
+status: finished
+
+岛屿数量（LeetCode 200）：遍历网格，遇 '1' 则 DFS/BFS 标记整块陆地并计数加一，将访问过的格子置为 '0' 避免重复。
+
+时间复杂度 O(m×n)，空间复杂度 O(m×n)（递归栈或队列；也可迭代 DFS 控制栈深）。

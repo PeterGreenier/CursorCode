@@ -1,0 +1,9 @@
+date: 2026-12-09
+problem: valid_parentheses
+model: default
+source: automation
+status: finished
+
+有效的括号（LeetCode 20）：栈遇左括号入栈，遇右括号则栈顶须为对应左括号，否则非法；结束栈须为空。
+
+时间复杂度 O(n)，空间复杂度 O(n)。
