@@ -1,0 +1,9 @@
+date: 2026-12-09
+problem: palindrome_linked_list
+model: default
+source: automation
+status: finished
+
+回文链表（LeetCode 234）：快慢指针找中点，反转后半段，再双指针比较前后半是否一致，最后可恢复链表结构。
+
+时间复杂度 O(n)，额外空间 O(1)（指针操作不计入额外结构空间）。

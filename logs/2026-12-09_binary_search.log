@@ -1,0 +1,9 @@
+date: 2026-12-09
+problem: binary_search
+model: default
+source: automation
+status: finished
+
+经典二分：有序数组上维护 [left, right]，取 mid 比较 target，收缩区间直至找到或 left>right 返回 -1。注意 mid 与边界闭区间写法避免死循环。
+
+时间复杂度 O(log n)，空间复杂度 O(1)。

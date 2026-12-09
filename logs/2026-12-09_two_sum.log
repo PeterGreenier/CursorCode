@@ -1,0 +1,9 @@
+date: 2026-12-09
+problem: two_sum
+model: default
+source: automation
+status: finished
+
+两数之和（LeetCode 1）：一次遍历，哈希表存储「值 → 下标」；对每个 nums[i] 查 target-nums[i] 是否已出现。
+
+时间复杂度 O(n)，空间复杂度 O(n)。
