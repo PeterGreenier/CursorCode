@@ -1,0 +1,15 @@
+date: 2026-12-10
+problem: lru_cache
+model: default
+source: automation
+status: finished
+
+解题说明：
+使用 `collections.OrderedDict`：`get`/`put` 命中后将键 `move_to_end` 标记为最近使用；
+容量超限时 `popitem(last=False)` 淘汰最久未访问项。实现 LeetCode 146 语义。
+
+复杂度：
+- get / put 均为 O(1) 均摊
+- 空间 O(capacity)
+
+测试：官方示例、容量 1、更新已存在键、连续 get 等用例通过。

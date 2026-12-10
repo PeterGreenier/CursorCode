@@ -1,0 +1,14 @@
+date: 2026-12-10
+problem: binary_search
+model: default
+source: automation
+status: finished
+
+解题说明：
+闭区间 [left, right] 二分：`mid = left + (right-left)//2`，依比较收缩边界。
+
+复杂度：
+- 时间 O(log n)
+- 空间 O(1)
+
+测试：示例及目标在端点、不存在、空数组等边界测试通过。
