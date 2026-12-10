@@ -1,0 +1,15 @@
+date: 2026-12-10
+problem: quick_sort
+model: default
+source: automation
+status: finished
+
+解题说明：
+采用 Lomuto 分区 + 递归：以区间末尾为枢轴，将小于等于枢轴的元素交换到左侧，
+枢轴落到正确位置后，对左右子区间递归排序。`quick_sort_inplace` 为整数组入口。
+
+复杂度：
+- 时间：平均 O(n log n)，最坏 O(n²)（已有序且每次选最差枢轴时）
+- 空间：递归栈平均 O(log n)，最坏 O(n)
+
+测试：固定用例、空/单元素、有序/逆序/全相同，以及多组随机数组均已通过。

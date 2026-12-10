@@ -1,0 +1,14 @@
+date: 2026-12-10
+problem: valid_parentheses
+model: default
+source: automation
+status: finished
+
+解题说明：
+栈处理括号：左括号入栈，右括号检查栈顶是否为对应左括号并弹出；结束栈须为空。
+
+复杂度：
+- 时间 O(n)
+- 空间 O(n)
+
+测试：题目示例及空串、单对、嵌套错误等用例通过。

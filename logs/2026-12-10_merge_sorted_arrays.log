@@ -1,0 +1,14 @@
+date: 2026-12-10
+problem: merge_sorted_arrays
+model: default
+source: automation
+status: finished
+
+解题说明：
+从 nums1 尾部双指针合并，先写入较大元素，避免覆盖 nums1 未处理部分；余下 nums2 拷贝到前部。
+
+复杂度：
+- 时间 O(m + n)
+- 空间 O(1) 原地
+
+测试：LeetCode 示例及 nums2 为空、nums1 有效部分为空等用例通过。
