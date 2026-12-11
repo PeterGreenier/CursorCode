@@ -1,0 +1,12 @@
+date: 2026-12-11
+problem: max_subarray
+model: default
+source: automation
+status: finished
+
+解题说明：
+Kadane：current_sum 表示以当前元素结尾的最大子数组和，每步 max(单独起段, 接在前面)；维护全局 max_sum。
+
+复杂度：时间 O(n)，空间 O(1)。
+
+测试：本地 `python3 solutions/max_subarray.py` 全部通过。
