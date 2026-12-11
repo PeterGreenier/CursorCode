@@ -1,0 +1,12 @@
+date: 2026-12-11
+problem: binary_search
+model: default
+source: automation
+status: finished
+
+解题说明：
+标准二分：维护 [left, right] 闭区间，中点与 target 比较缩小区间，找到返回下标否则 -1。
+
+复杂度：时间 O(log n)，空间 O(1)。
+
+测试：本地 `python3 solutions/binary_search.py` 全部通过。
