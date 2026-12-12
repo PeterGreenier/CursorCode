@@ -1,0 +1,18 @@
+date: 2026-12-12
+problem: top_k_frequent
+model: default
+source: automation
+status: finished
+
+## 题意
+给定整数数组与 k，返回出现频率最高的 k 个元素（顺序不限）。
+
+## 解法
+采用桶排序：先用 Counter 统计频次，再建立下标为频次的桶列表，从高频率桶向低频率桶收集元素直至凑满 k 个。备选实现为大小为 k 的最小堆。
+
+## 复杂度
+- 时间：O(n)，n 为数组长度（统计 + 填桶 + 逆序扫描桶）
+- 空间：O(n)，桶与频次表
+
+## 验证
+运行 `python3 solutions/top_k_frequent.py`，全部断言通过。
