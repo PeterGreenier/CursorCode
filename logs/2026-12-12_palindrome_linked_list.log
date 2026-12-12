@@ -1,0 +1,18 @@
+date: 2026-12-12
+problem: palindrome_linked_list
+model: default
+source: automation
+status: finished
+
+## 题意
+判断单链表是否为回文，要求 O(n) 时间、O(1) 额外空间。
+
+## 解法
+快慢指针定位后半段起点，反转后半段后与前半段逐节点比较；比较结束后将后半段再次反转以恢复链表结构。
+
+## 复杂度
+- 时间：O(n)
+- 空间：O(1)，仅使用常数个指针
+
+## 验证
+运行 `python3 solutions/palindrome_linked_list.py`，覆盖空链表、单节点、奇偶长度等用例，全部通过。

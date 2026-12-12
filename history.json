@@ -1,0 +1,37 @@
+{
+  "runs": [
+    {
+      "date": "2026-12-12",
+      "problem_id": "top_k_frequent",
+      "title": "前 K 个高频元素",
+      "model": "default",
+      "source": "automation",
+      "status": "finished",
+      "started_at": "2026-12-12T10:04:52+00:00",
+      "finished_at": "2026-12-12T10:05:00+00:00",
+      "log_file": "logs/2026-12-12_top_k_frequent.log"
+    },
+    {
+      "date": "2026-12-12",
+      "problem_id": "number_of_islands",
+      "title": "岛屿数量",
+      "model": "default",
+      "source": "automation",
+      "status": "finished",
+      "started_at": "2026-12-12T10:05:01+00:00",
+      "finished_at": "2026-12-12T10:05:10+00:00",
+      "log_file": "logs/2026-12-12_number_of_islands.log"
+    },
+    {
+      "date": "2026-12-12",
+      "problem_id": "palindrome_linked_list",
+      "title": "回文链表",
+      "model": "default",
+      "source": "automation",
+      "status": "finished",
+      "started_at": "2026-12-12T10:05:11+00:00",
+      "finished_at": "2026-12-12T10:05:16+00:00",
+      "log_file": "logs/2026-12-12_palindrome_linked_list.log"
+    }
+  ]
+}
