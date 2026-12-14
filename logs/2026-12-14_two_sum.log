@@ -1,0 +1,10 @@
+date: 2026-12-14
+problem: two_sum
+model: default
+source: automation
+status: finished
+
+哈希表一次遍历，存 value->index，查找 complement=target-num。
+时间复杂度 O(n)，空间复杂度 O(n)。
+
+本地测试：python3 solutions/two_sum.py — All tests passed.

@@ -1,0 +1,10 @@
+date: 2026-12-14
+problem: merge_sorted_arrays
+model: default
+source: automation
+status: finished
+
+双指针从 nums1/nums2 尾部向 nums1 末尾填充，避免覆盖。
+时间复杂度 O(m+n)，空间复杂度 O(1)。
+
+本地测试：python3 solutions/merge_sorted_arrays.py — All tests passed.
