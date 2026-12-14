@@ -1,0 +1,10 @@
+date: 2026-12-14
+problem: max_subarray
+model: default
+source: automation
+status: finished
+
+Kadane：current_sum=max(a[i], current_sum+a[i])，维护 max_sum。
+时间复杂度 O(n)，空间复杂度 O(1)。
+
+本地测试：python3 solutions/max_subarray.py — All tests passed.

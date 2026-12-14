@@ -1,0 +1,114 @@
+{
+  "runs": [
+    {
+      "date": "2026-12-14",
+      "problem_id": "palindrome_linked_list",
+      "title": "回文链表",
+      "model": "default",
+      "source": "automation",
+      "status": "finished",
+      "started_at": "2026-12-14T10:03:10Z",
+      "finished_at": "2026-12-14T10:03:50Z",
+      "log_file": "logs/2026-12-14_palindrome_linked_list.log"
+    },
+    {
+      "date": "2026-12-14",
+      "problem_id": "two_sum",
+      "title": "两数之和",
+      "model": "default",
+      "source": "automation",
+      "status": "finished",
+      "started_at": "2026-12-14T10:05:10Z",
+      "finished_at": "2026-12-14T10:05:50Z",
+      "log_file": "logs/2026-12-14_two_sum.log"
+    },
+    {
+      "date": "2026-12-14",
+      "problem_id": "reverse_linked_list",
+      "title": "反转链表",
+      "model": "default",
+      "source": "automation",
+      "status": "finished",
+      "started_at": "2026-12-14T10:07:10Z",
+      "finished_at": "2026-12-14T10:07:50Z",
+      "log_file": "logs/2026-12-14_reverse_linked_list.log"
+    },
+    {
+      "date": "2026-12-14",
+      "problem_id": "valid_parentheses",
+      "title": "有效的括号",
+      "model": "default",
+      "source": "automation",
+      "status": "finished",
+      "started_at": "2026-12-14T10:09:10Z",
+      "finished_at": "2026-12-14T10:09:50Z",
+      "log_file": "logs/2026-12-14_valid_parentheses.log"
+    },
+    {
+      "date": "2026-12-14",
+      "problem_id": "binary_search",
+      "title": "二分查找",
+      "model": "default",
+      "source": "automation",
+      "status": "finished",
+      "started_at": "2026-12-14T10:11:10Z",
+      "finished_at": "2026-12-14T10:11:50Z",
+      "log_file": "logs/2026-12-14_binary_search.log"
+    },
+    {
+      "date": "2026-12-14",
+      "problem_id": "merge_sorted_arrays",
+      "title": "合并两个有序数组",
+      "model": "default",
+      "source": "automation",
+      "status": "finished",
+      "started_at": "2026-12-14T10:13:10Z",
+      "finished_at": "2026-12-14T10:13:50Z",
+      "log_file": "logs/2026-12-14_merge_sorted_arrays.log"
+    },
+    {
+      "date": "2026-12-14",
+      "problem_id": "max_subarray",
+      "title": "最大子数组和",
+      "model": "default",
+      "source": "automation",
+      "status": "finished",
+      "started_at": "2026-12-14T10:15:10Z",
+      "finished_at": "2026-12-14T10:15:50Z",
+      "log_file": "logs/2026-12-14_max_subarray.log"
+    },
+    {
+      "date": "2026-12-14",
+      "problem_id": "climbing_stairs",
+      "title": "爬楼梯",
+      "model": "default",
+      "source": "automation",
+      "status": "finished",
+      "started_at": "2026-12-14T10:17:10Z",
+      "finished_at": "2026-12-14T10:17:50Z",
+      "log_file": "logs/2026-12-14_climbing_stairs.log"
+    },
+    {
+      "date": "2026-12-14",
+      "problem_id": "longest_substring",
+      "title": "无重复字符的最长子串",
+      "model": "default",
+      "source": "automation",
+      "status": "finished",
+      "started_at": "2026-12-14T10:19:10Z",
+      "finished_at": "2026-12-14T10:19:50Z",
+      "log_file": "logs/2026-12-14_longest_substring.log"
+    },
+    {
+      "date": "2026-12-14",
+      "problem_id": "level_order_traversal",
+      "title": "二叉树的层序遍历",
+      "model": "default",
+      "source": "automation",
+      "status": "finished",
+      "started_at": "2026-12-14T10:21:10Z",
+      "finished_at": "2026-12-14T10:21:50Z",
+      "log_file": "logs/2026-12-14_level_order_traversal.log"
+    }
+  ]
+}
