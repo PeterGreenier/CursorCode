@@ -1,0 +1,10 @@
+date: 2026-12-15
+problem: valid_parentheses
+model: default
+source: automation
+status: finished
+
+解题说明：
+栈维护左括号；遇右括号时栈顶须为对应左括号，否则非法。结尾栈须为空。
+
+复杂度：时间 O(n)，空间 O(n)（栈）。
