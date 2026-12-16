@@ -1,0 +1,18 @@
+date: 2026-12-16
+problem: valid_parentheses
+model: default
+source: automation
+status: finished
+
+## 解题说明
+
+LeetCode 20 有效的括号：用栈维护未匹配的左括号。遇左括号入栈；遇右括号时检查栈顶是否为对应左括号，匹配则弹出，否则无效。结束时栈必须为空。
+
+## 复杂度
+
+- 时间：O(n)
+- 空间：O(n)，最坏情况下栈存全部左括号
+
+## 验证
+
+已运行 `solutions/valid_parentheses.py` 内置测试，全部通过。

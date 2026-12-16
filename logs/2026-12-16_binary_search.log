@@ -1,0 +1,18 @@
+date: 2026-12-16
+problem: binary_search
+model: default
+source: automation
+status: finished
+
+## 解题说明
+
+经典二分查找：在有序数组上维护闭区间 [left, right]，取中点与 target 比较，缩小一半搜索范围，直到命中或区间为空返回 -1。中点用 `left + (right - left) // 2` 计算以避免溢出。
+
+## 复杂度
+
+- 时间：O(log n)
+- 空间：O(1)
+
+## 验证
+
+已运行 `solutions/binary_search.py` 内置边界与示例测试，全部通过。
