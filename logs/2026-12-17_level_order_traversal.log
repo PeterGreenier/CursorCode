@@ -1,0 +1,13 @@
+date: 2026-12-17
+problem: level_order_traversal
+model: default
+source: automation
+status: finished
+
+解题思路：BFS。队列初始放根；每轮按当前层节点数 level_size 依次出队、记录值、子节点入队，形成逐层结果。
+
+实现文件：solutions/level_order_traversal.py（含 TreeNode）。
+
+复杂度：时间 O(n)，空间 O(n)（队列最坏一层满）。
+
+本地测试：示例树、单节点、空树 — All tests passed.

@@ -1,0 +1,13 @@
+date: 2026-12-17
+problem: climbing_stairs
+model: default
+source: automation
+status: finished
+
+解题思路：dp[i] 为到达第 i 阶的方法数，dp[i]=dp[i-1]+dp[i-2]，即斐波那契。边界 n<=2 直接返回 n。
+
+实现文件：solutions/climbing_stairs.py。
+
+复杂度：时间 O(n)，空间 O(n)（可压缩为 O(1)）。
+
+本地测试：n=1..10 — All tests passed.
