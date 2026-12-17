@@ -1,0 +1,13 @@
+date: 2026-12-17
+problem: longest_substring
+model: default
+source: automation
+status: finished
+
+解题思路：滑动窗口 [left, right]。哈希表记录字符最近下标；若当前字符在窗口内重复，left 跳到上次位置+1。每步更新 max_len。
+
+实现文件：solutions/longest_substring.py。
+
+复杂度：时间 O(n)，空间 O(min(n, 字符集大小))。
+
+本地测试：abcabcbb、pwwkew、abba 等 — All tests passed.

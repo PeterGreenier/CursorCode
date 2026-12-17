@@ -1,0 +1,13 @@
+date: 2026-12-17
+problem: merge_sorted_arrays
+model: default
+source: automation
+status: finished
+
+解题思路：从 nums1、nums2 尾部向 nums1 合并区尾部填充，取较大者写入，避免覆盖 nums1 尚未处理的元素。nums2 若仍有剩余则拷贝到前部。
+
+实现文件：solutions/merge_sorted_arrays.py。
+
+复杂度：时间 O(m+n)，空间 O(1)。
+
+本地测试：LeetCode 示例及 nums2 全大于 nums1 有效段 — All tests passed.

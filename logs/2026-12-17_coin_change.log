@@ -1,0 +1,13 @@
+date: 2026-12-17
+problem: coin_change
+model: default
+source: automation
+status: finished
+
+解题思路：完全背包 DP。dp[i] 为凑金额 i 的最少硬币数，dp[0]=0，对每个 i 枚举硬币更新 min(dp[i], dp[i-coin]+1)。无解返回 -1。
+
+实现文件：solutions/coin_change.py。
+
+复杂度：时间 O(amount * len(coins))，空间 O(amount)。
+
+本地测试：11→3 枚、无解、amount=0 — All tests passed.

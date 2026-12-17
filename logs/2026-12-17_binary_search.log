@@ -1,0 +1,13 @@
+date: 2026-12-17
+problem: binary_search
+model: default
+source: automation
+status: finished
+
+解题思路：在闭区间 [left, right] 上二分。取 mid = left + (right-left)//2，与 target 比较后收缩左或右边界，找到则返回下标，区间为空返回 -1。
+
+实现文件：solutions/binary_search.py。
+
+复杂度：时间 O(log n)，空间 O(1)。
+
+本地测试：含空数组、单元素、边界命中与未命中 — All tests passed.

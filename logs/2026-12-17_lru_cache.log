@@ -1,0 +1,13 @@
+date: 2026-12-17
+problem: lru_cache
+model: default
+source: automation
+status: finished
+
+解题思路：OrderedDict 实现 LRU。get/put 命中后 move_to_end 标记最近使用；超容量 popitem(last=False) 淘汰最久未用。
+
+实现文件：solutions/lru_cache.py（LRUCache 类）。
+
+复杂度：get、put 均为平均 O(1)。
+
+本地测试：LeetCode 示例、容量 1、更新已存在键、连续 get — All tests passed.
