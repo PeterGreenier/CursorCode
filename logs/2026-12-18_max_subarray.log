@@ -1,0 +1,16 @@
+date: 2026-12-18
+problem: max_subarray
+model: default
+source: automation
+status: finished
+
+## 解题说明
+
+Kadane 算法：维护 `current_sum`（以当前下标结尾的最大子数组和）与全局 `max_sum`。
+对每个元素，`current_sum = max(num, current_sum + num)`，即要么接入前段子数组，要么从新元素重新开始；
+然后更新 `max_sum`。
+
+## 复杂度
+
+- 时间：O(n)，单次遍历
+- 空间：O(1)

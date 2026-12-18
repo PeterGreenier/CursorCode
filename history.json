@@ -1,0 +1,37 @@
+{
+  "runs": [
+    {
+      "date": "2026-12-18",
+      "problem_id": "binary_search",
+      "title": "二分查找",
+      "model": "default",
+      "source": "automation",
+      "status": "finished",
+      "started_at": "2026-12-18T10:01:46+00:00",
+      "finished_at": "2026-12-18T10:02:10+00:00",
+      "log_file": "logs/2026-12-18_binary_search.log"
+    },
+    {
+      "date": "2026-12-18",
+      "problem_id": "merge_sorted_arrays",
+      "title": "合并两个有序数组",
+      "model": "default",
+      "source": "automation",
+      "status": "finished",
+      "started_at": "2026-12-18T10:02:11+00:00",
+      "finished_at": "2026-12-18T10:02:35+00:00",
+      "log_file": "logs/2026-12-18_merge_sorted_arrays.log"
+    },
+    {
+      "date": "2026-12-18",
+      "problem_id": "max_subarray",
+      "title": "最大子数组和",
+      "model": "default",
+      "source": "automation",
+      "status": "finished",
+      "started_at": "2026-12-18T10:02:36+00:00",
+      "finished_at": "2026-12-18T10:03:00+00:00",
+      "log_file": "logs/2026-12-18_max_subarray.log"
+    }
+  ]
+}
