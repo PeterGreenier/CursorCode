@@ -1,0 +1,16 @@
+date: 2026-12-20
+problem: level_order_traversal
+model: default
+source: automation
+status: finished
+
+## 解题说明
+
+BFS 层序遍历：队列初始放入根节点；每轮按当前队列长度处理一层，依次出队、记录值、将孩子入队。
+
+实现见 `solutions/level_order_traversal.py`，含 `TreeNode` 定义。
+
+## 复杂度
+
+- 时间：O(n)，每个节点入出队一次
+- 空间：O(n)，队列最多约一层节点数（最坏满层）

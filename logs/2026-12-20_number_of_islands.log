@@ -1,0 +1,16 @@
+date: 2026-12-20
+problem: number_of_islands
+model: default
+source: automation
+status: finished
+
+## 解题说明
+
+遍历网格，遇到 `'1'` 时岛屿数 +1，并 DFS 四向淹没整块陆地（置为 `'0'`），避免额外 visited 数组。
+
+实现见 `solutions/number_of_islands.py`。
+
+## 复杂度
+
+- 时间：O(rows × cols)
+- 空间：O(rows × cols) 最坏递归栈
