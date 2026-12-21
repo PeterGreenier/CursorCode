@@ -1,0 +1,12 @@
+date: 2026-12-21
+problem: top_k_frequent
+model: default
+source: automation
+status: finished
+
+LeetCode 347 前 K 个高频元素：先 Counter 统计频次，再用最小堆维护大小为 k 的频次最高的 k 个元素。
+
+时间复杂度：O(n log k)
+空间复杂度：O(n)
+
+本地运行 solutions/top_k_frequent.py 全部测试通过。

@@ -1,0 +1,12 @@
+date: 2026-12-21
+problem: level_order_traversal
+model: default
+source: automation
+status: finished
+
+LeetCode 102 二叉树层序遍历：BFS 队列，每层循环处理当前层节点数，将非空子节点入队。
+
+时间复杂度：O(n)
+空间复杂度：O(n)（队列最宽一层）
+
+本地运行 solutions/level_order_traversal.py 全部测试通过。

@@ -1,0 +1,12 @@
+date: 2026-12-21
+problem: number_of_islands
+model: default
+source: automation
+status: finished
+
+LeetCode 200 岛屿数量：遍历网格，遇 '1' 则 DFS/BFS 沉岛（标记为已访问），岛屿计数加一。
+
+时间复杂度：O(m × n)
+空间复杂度：O(m × n)（最坏 DFS 栈）/ BFS 队列同阶
+
+本地运行 solutions/number_of_islands.py 全部测试通过。

@@ -1,0 +1,13 @@
+date: 2026-12-21
+problem: coin_change
+model: default
+source: automation
+status: finished
+
+LeetCode 322 零钱兑换：完全背包 DP，dp[amount] 为凑出 amount 的最少硬币数；
+初始化 dp[0]=0，其余为无穷大，对每个面额正向更新。
+
+时间复杂度：O(amount × |coins|)
+空间复杂度：O(amount)
+
+本地运行 solutions/coin_change.py 全部测试通过。

@@ -1,0 +1,12 @@
+date: 2026-12-21
+problem: palindrome_linked_list
+model: default
+source: automation
+status: finished
+
+LeetCode 234 回文链表：快慢指针找中点，反转后半段，前后半段逐节点比较，可选恢复链表。
+
+时间复杂度：O(n)
+空间复杂度：O(1)
+
+本地运行 solutions/palindrome_linked_list.py 全部测试通过。

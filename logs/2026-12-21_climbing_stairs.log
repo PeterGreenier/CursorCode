@@ -1,0 +1,13 @@
+date: 2026-12-21
+problem: climbing_stairs
+model: default
+source: automation
+status: finished
+
+LeetCode 70 爬楼梯：动态规划，dp[i] = dp[i-1] + dp[i-2]，边界 n<=2 时直接返回 n。
+可滚动变量优化至 O(1) 额外空间。
+
+时间复杂度：O(n)
+空间复杂度：O(1)（滚动 DP）/ O(n)（数组版）
+
+本地运行 solutions/climbing_stairs.py 全部测试通过。

@@ -1,0 +1,12 @@
+date: 2026-12-21
+problem: two_sum
+model: default
+source: automation
+status: finished
+
+LeetCode 1 两数之和：哈希表存储已遍历值到下标，对每个 nums[i] 查 target - nums[i] 是否已存在。
+
+时间复杂度：O(n)
+空间复杂度：O(n)
+
+本地运行 solutions/two_sum.py 全部测试通过。
