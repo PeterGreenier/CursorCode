@@ -1,0 +1,11 @@
+date: 2026-12-22
+problem: level_order_traversal
+model: default
+source: automation
+status: finished
+
+解题说明：
+使用队列 BFS：将根入队，每次处理一层（记录当前层大小），依次出队节点、记录值，并将左右子节点入队。
+
+时间复杂度：O(n)，访问每个节点一次。
+空间复杂度：O(n)，队列最多容纳一层节点。

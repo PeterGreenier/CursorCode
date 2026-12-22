@@ -1,0 +1,11 @@
+date: 2026-12-22
+problem: lru_cache
+model: default
+source: automation
+status: finished
+
+解题说明：
+OrderedDict 维护访问顺序：get/put 命中时 move_to_end；容量超限时 popitem(last=False) 淘汰最久未用。
+
+时间复杂度：get/put 均为 O(1)。
+空间复杂度：O(capacity)。

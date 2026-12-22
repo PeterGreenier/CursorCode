@@ -1,0 +1,12 @@
+date: 2026-12-22
+problem: longest_substring
+model: default
+source: automation
+status: finished
+
+解题说明：
+滑动窗口维护无重复子串。右指针扩展窗口，用哈希集合记录窗口内字符；若新字符重复则左指针收缩直到无重复。
+更新窗口过程中的最大长度即为答案。
+
+时间复杂度：O(n)，每个字符至多进出窗口各一次。
+空间复杂度：O(min(m, n))，m 为字符集大小。

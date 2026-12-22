@@ -1,0 +1,12 @@
+date: 2026-12-22
+problem: coin_change
+model: default
+source: automation
+status: finished
+
+解题说明：
+完全背包 DP：dp[i] 表示凑成金额 i 所需最少硬币数，初值 dp[0]=0，其余为无穷大。
+对每个金额 i，枚举每枚硬币 c，若 i>=c 则 dp[i]=min(dp[i], dp[i-c]+1)。
+
+时间复杂度：O(amount * len(coins))。
+空间复杂度：O(amount)。

@@ -1,0 +1,11 @@
+date: 2026-12-22
+problem: number_of_islands
+model: default
+source: automation
+status: finished
+
+解题说明：
+遍历网格，遇 '1' 则岛屿数+1 并用 DFS/BFS 将与当前陆地相连的 '1' 标记为已访问（改为 '0'）。
+
+时间复杂度：O(m * n)。
+空间复杂度：O(m * n) 最坏递归/队列。

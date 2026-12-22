@@ -1,0 +1,11 @@
+date: 2026-12-22
+problem: top_k_frequent
+model: default
+source: automation
+status: finished
+
+解题说明：
+先统计频次，再用最小堆维护大小为 k 的堆（或桶排序按频次索引）。
+
+时间复杂度：O(n log k)（堆方案）。
+空间复杂度：O(n)。

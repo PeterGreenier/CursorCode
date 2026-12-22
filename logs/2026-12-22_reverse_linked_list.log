@@ -1,0 +1,11 @@
+date: 2026-12-22
+problem: reverse_linked_list
+model: default
+source: automation
+status: finished
+
+解题说明：
+迭代三指针 prev/curr/next，逐个将 curr.next 指向 prev，然后前移。
+
+时间复杂度：O(n)。
+空间复杂度：O(1)。
