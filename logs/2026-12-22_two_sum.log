@@ -1,0 +1,11 @@
+date: 2026-12-22
+problem: two_sum
+model: default
+source: automation
+status: finished
+
+解题说明：
+单次遍历 + 哈希表：对每个 nums[i]，查找 target-nums[i] 是否已出现，是则返回两下标；否则记录值与下标。
+
+时间复杂度：O(n)。
+空间复杂度：O(n)。
