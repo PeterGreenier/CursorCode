@@ -1,0 +1,8 @@
+date: 2026-12-23
+problem: level_order_traversal
+model: default
+source: automation
+status: finished
+
+层序遍历：队列 BFS，逐层入队出队，每层收集节点值。
+时间 O(n)，空间 O(n)（队列与结果）。

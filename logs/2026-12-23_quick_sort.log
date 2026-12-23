@@ -1,0 +1,8 @@
+date: 2026-12-23
+problem: quick_sort
+model: default
+source: automation
+status: finished
+
+原地 Lomuto 分区：选枢轴、双指针划分、递归左右子数组。
+期望时间 O(n log n)，最坏 O(n²)；额外空间 O(log n) 递归栈。
