@@ -1,0 +1,7 @@
+date: 2026-12-23
+problem: lru_cache
+model: default
+source: automation
+status: finished
+
+OrderedDict：get 时 move_to_end，put 超容量时 popitem(last=False)，均摊 O(1)。

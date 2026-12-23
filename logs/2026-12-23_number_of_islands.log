@@ -1,0 +1,8 @@
+date: 2026-12-23
+problem: number_of_islands
+model: default
+source: automation
+status: finished
+
+网格 DFS/BFS：遇 '1' 计数并沉没相连陆地。
+时间 O(m×n)，空间 O(m×n) 递归/队列最坏情况。

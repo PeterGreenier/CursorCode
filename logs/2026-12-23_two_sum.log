@@ -1,0 +1,8 @@
+date: 2026-12-23
+problem: two_sum
+model: default
+source: automation
+status: finished
+
+哈希表一次遍历：查 complement = target - nums[i]，未命中则存入当前值与下标。
+时间 O(n)，空间 O(n)。

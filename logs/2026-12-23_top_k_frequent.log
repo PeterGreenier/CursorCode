@@ -1,0 +1,8 @@
+date: 2026-12-23
+problem: top_k_frequent
+model: default
+source: automation
+status: finished
+
+统计频次后用最小堆维护 size=k，或桶排序按频次从高到低取 k 个。
+时间 O(n log k)（堆）或 O(n)（桶），空间 O(n)。
