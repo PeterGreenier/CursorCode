@@ -1,0 +1,13 @@
+date: 2026-12-24
+problem: binary_search
+model: default
+source: automation
+status: finished
+
+解题说明：
+经典二分：维护 [lo, hi]，比较 mid 与 target，缩小区间；注意边界与循环条件。
+
+时间复杂度：O(log n)
+空间复杂度：O(1)
+
+本地运行 solutions/binary_search.py 全部测试通过。

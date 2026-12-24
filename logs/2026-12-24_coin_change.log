@@ -1,0 +1,13 @@
+date: 2026-12-24
+problem: coin_change
+model: default
+source: automation
+status: finished
+
+解题说明：
+采用一维 DP（完全背包求最小值）。dp[i] 表示凑成金额 i 的最少硬币数，对每个 i 枚举所有 coin 更新 dp[i] = min(dp[i], dp[i-coin]+1)。
+
+时间复杂度：O(amount * len(coins))
+空间复杂度：O(amount)
+
+本地运行 solutions/coin_change.py 全部测试通过。
