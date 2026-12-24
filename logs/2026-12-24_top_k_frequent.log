@@ -1,0 +1,13 @@
+date: 2026-12-24
+problem: top_k_frequent
+model: default
+source: automation
+status: finished
+
+解题说明：
+先 Counter 统计频次，再用大小为 k 的最小堆维护当前 top k（或桶排序）。堆方案对 n 个不同元素为 O(n log k)。
+
+时间复杂度：O(n log k)（堆）
+空间复杂度：O(n)
+
+本地运行 solutions/top_k_frequent.py 全部测试通过。

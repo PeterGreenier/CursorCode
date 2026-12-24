@@ -1,0 +1,13 @@
+date: 2026-12-24
+problem: lru_cache
+model: default
+source: automation
+status: finished
+
+解题说明：
+使用 collections.OrderedDict：get 时将键移到末尾表示最近使用；put 时写入并淘汰最久未使用（队首）。容量超限时 popitem(last=False)。
+
+get/put 均为 O(1) 平均。
+空间复杂度：O(capacity)
+
+本地运行 solutions/lru_cache.py 全部测试通过。
