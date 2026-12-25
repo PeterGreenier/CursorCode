@@ -1,0 +1,9 @@
+date: 2026-12-25
+problem: valid_parentheses
+model: default
+source: automation
+status: finished
+
+栈匹配左右括号。时间 O(n)，空间 O(n)。
+
+本地运行 solutions/valid_parentheses.py 测试通过。

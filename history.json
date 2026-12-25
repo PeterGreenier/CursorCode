@@ -1,0 +1,114 @@
+{
+  "runs": [
+    {
+      "date": "2026-12-25",
+      "problem_id": "quick_sort",
+      "title": "快速排序",
+      "model": "default",
+      "source": "automation",
+      "status": "finished",
+      "started_at": "2026-12-25T10:03:35Z",
+      "finished_at": "2026-12-25T10:04:20Z",
+      "log_file": "logs/2026-12-25_quick_sort.log"
+    },
+    {
+      "date": "2026-12-25",
+      "problem_id": "lru_cache",
+      "title": "LRU 缓存",
+      "model": "default",
+      "source": "automation",
+      "status": "finished",
+      "started_at": "2026-12-25T10:05:35Z",
+      "finished_at": "2026-12-25T10:06:20Z",
+      "log_file": "logs/2026-12-25_lru_cache.log"
+    },
+    {
+      "date": "2026-12-25",
+      "problem_id": "top_k_frequent",
+      "title": "前 K 个高频元素",
+      "model": "default",
+      "source": "automation",
+      "status": "finished",
+      "started_at": "2026-12-25T10:07:35Z",
+      "finished_at": "2026-12-25T10:08:20Z",
+      "log_file": "logs/2026-12-25_top_k_frequent.log"
+    },
+    {
+      "date": "2026-12-25",
+      "problem_id": "number_of_islands",
+      "title": "岛屿数量",
+      "model": "default",
+      "source": "automation",
+      "status": "finished",
+      "started_at": "2026-12-25T10:09:35Z",
+      "finished_at": "2026-12-25T10:10:20Z",
+      "log_file": "logs/2026-12-25_number_of_islands.log"
+    },
+    {
+      "date": "2026-12-25",
+      "problem_id": "palindrome_linked_list",
+      "title": "回文链表",
+      "model": "default",
+      "source": "automation",
+      "status": "finished",
+      "started_at": "2026-12-25T10:11:35Z",
+      "finished_at": "2026-12-25T10:12:20Z",
+      "log_file": "logs/2026-12-25_palindrome_linked_list.log"
+    },
+    {
+      "date": "2026-12-25",
+      "problem_id": "two_sum",
+      "title": "两数之和",
+      "model": "default",
+      "source": "automation",
+      "status": "finished",
+      "started_at": "2026-12-25T10:13:35Z",
+      "finished_at": "2026-12-25T10:14:20Z",
+      "log_file": "logs/2026-12-25_two_sum.log"
+    },
+    {
+      "date": "2026-12-25",
+      "problem_id": "reverse_linked_list",
+      "title": "反转链表",
+      "model": "default",
+      "source": "automation",
+      "status": "finished",
+      "started_at": "2026-12-25T10:15:35Z",
+      "finished_at": "2026-12-25T10:16:20Z",
+      "log_file": "logs/2026-12-25_reverse_linked_list.log"
+    },
+    {
+      "date": "2026-12-25",
+      "problem_id": "valid_parentheses",
+      "title": "有效的括号",
+      "model": "default",
+      "source": "automation",
+      "status": "finished",
+      "started_at": "2026-12-25T10:17:35Z",
+      "finished_at": "2026-12-25T10:18:20Z",
+      "log_file": "logs/2026-12-25_valid_parentheses.log"
+    },
+    {
+      "date": "2026-12-25",
+      "problem_id": "binary_search",
+      "title": "二分查找",
+      "model": "default",
+      "source": "automation",
+      "status": "finished",
+      "started_at": "2026-12-25T10:19:35Z",
+      "finished_at": "2026-12-25T10:20:20Z",
+      "log_file": "logs/2026-12-25_binary_search.log"
+    },
+    {
+      "date": "2026-12-25",
+      "problem_id": "merge_sorted_arrays",
+      "title": "合并两个有序数组",
+      "model": "default",
+      "source": "automation",
+      "status": "finished",
+      "started_at": "2026-12-25T10:21:35Z",
+      "finished_at": "2026-12-25T10:22:20Z",
+      "log_file": "logs/2026-12-25_merge_sorted_arrays.log"
+    }
+  ]
+}

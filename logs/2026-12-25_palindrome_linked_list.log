@@ -1,0 +1,9 @@
+date: 2026-12-25
+problem: palindrome_linked_list
+model: default
+source: automation
+status: finished
+
+快慢指针找中点、反转后半段、比较后恢复。时间 O(n)，额外空间 O(1)。
+
+本地运行 solutions/palindrome_linked_list.py 测试通过。

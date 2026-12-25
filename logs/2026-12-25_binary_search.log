@@ -1,0 +1,9 @@
+date: 2026-12-25
+problem: binary_search
+model: default
+source: automation
+status: finished
+
+闭区间二分查找有序数组。时间 O(log n)，空间 O(1)。
+
+本地运行 solutions/binary_search.py 测试通过。

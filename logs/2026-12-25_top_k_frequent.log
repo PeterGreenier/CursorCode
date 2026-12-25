@@ -1,0 +1,9 @@
+date: 2026-12-25
+problem: top_k_frequent
+model: default
+source: automation
+status: finished
+
+Counter 统计 + 频率桶从高到低收集。时间 O(n)，空间 O(n)。
+
+本地运行 solutions/top_k_frequent.py 测试通过。
