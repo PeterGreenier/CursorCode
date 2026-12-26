@@ -1,0 +1,10 @@
+date: 2026-12-26
+problem: binary_search
+model: default
+source: automation
+status: finished
+
+解题思路：在 [left, right] 闭区间或半开区间中比较 mid 与 target，缩小区间直至找到或 left>right。
+
+时间复杂度：O(log n)。
+空间复杂度：O(1)。

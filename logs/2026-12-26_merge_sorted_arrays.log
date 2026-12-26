@@ -1,0 +1,10 @@
+date: 2026-12-26
+problem: merge_sorted_arrays
+model: default
+source: automation
+status: finished
+
+解题思路：从 nums1 尾部双指针填入较大值，避免覆盖未处理元素；再处理 nums2 剩余。
+
+时间复杂度：O(m+n)。
+空间复杂度：O(1) 原地。
