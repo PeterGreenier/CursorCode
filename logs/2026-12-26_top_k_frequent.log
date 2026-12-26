@@ -1,0 +1,10 @@
+date: 2026-12-26
+problem: top_k_frequent
+model: default
+source: automation
+status: finished
+
+解题思路：先用 Counter 统计频次，再用最小堆维护当前前 K 大（堆顶为 K 个中频次最小者）；遍历频次表，堆未满则 push，否则若当前频次大于堆顶则替换。
+
+时间复杂度：O(n log k)，n 为不同元素个数。
+空间复杂度：O(n) 计数 + O(k) 堆。

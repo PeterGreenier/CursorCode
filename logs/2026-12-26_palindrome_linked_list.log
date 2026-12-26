@@ -1,0 +1,10 @@
+date: 2026-12-26
+problem: palindrome_linked_list
+model: default
+source: automation
+status: finished
+
+解题思路：快慢指针找中点，反转后半链表，再前后半逐个比较；比较后可选择恢复链表。
+
+时间复杂度：O(n)。
+空间复杂度：O(1) 额外空间。

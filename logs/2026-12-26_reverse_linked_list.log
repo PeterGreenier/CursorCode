@@ -1,0 +1,10 @@
+date: 2026-12-26
+problem: reverse_linked_list
+model: default
+source: automation
+status: finished
+
+解题思路：迭代三指针 prev/curr/next，逐个反转 curr.next；或递归到尾部再回溯拼接。
+
+时间复杂度：O(n)。
+空间复杂度：O(1) 迭代 / O(n) 递归栈。
