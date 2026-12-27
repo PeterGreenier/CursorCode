@@ -1,0 +1,14 @@
+date: 2026-12-27
+problem: number_of_islands
+model: default
+source: automation
+status: finished
+
+题目：LeetCode 200 岛屿数量。
+
+解法：双重循环扫描网格；遇 '1' 则岛屿数 +1 并从该格 DFS 四向淹没连通陆地（将 '1' 改为 '0'），避免额外 visited 数组。
+
+时间复杂度：O(m×n)，每个格子最多访问常数次。
+空间复杂度：O(m×n)，递归栈最坏情况（整片陆地）。
+
+测试：LeetCode 示例、空网格、全水、全陆、单行等边界用例通过。
