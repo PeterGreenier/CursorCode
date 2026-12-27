@@ -1,0 +1,14 @@
+date: 2026-12-27
+problem: top_k_frequent
+model: default
+source: automation
+status: finished
+
+题目：LeetCode 347 前 K 个高频元素。
+
+解法：先用 Counter 统计各元素频率，再建桶 buckets[i] 存放出现 i 次的所有数字；从高频桶向低频桶收集元素直至凑满 k 个。主实现为桶排序；另附最小堆备选实现 top_k_frequent_heap。
+
+时间复杂度：O(n)，n 为数组长度（统计 + 填桶 + 倒序扫描桶）。
+空间复杂度：O(n)，频率表与桶数组。
+
+测试：examples 与堆实现一致性均通过。
