@@ -1,0 +1,10 @@
+date: 2026-12-28
+problem: longest_substring
+model: default
+source: automation
+status: finished
+
+解题说明：
+滑动窗口 [left,right]，哈希表记字符最近下标；重复则左移 left。
+
+复杂度：时间 O(n)，空间 O(min(n, 字符集))。

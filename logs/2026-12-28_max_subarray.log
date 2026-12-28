@@ -1,0 +1,10 @@
+date: 2026-12-28
+problem: max_subarray
+model: default
+source: automation
+status: finished
+
+解题说明：
+Kadane：维护以当前位置结尾的最大子数组和 current_max 与全局 max_sum。
+
+复杂度：时间 O(n)，空间 O(1)。
