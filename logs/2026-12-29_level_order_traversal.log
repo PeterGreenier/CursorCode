@@ -1,0 +1,10 @@
+date: 2026-12-29
+problem: level_order_traversal
+model: default
+source: automation
+status: finished
+
+解法：BFS 队列；每轮先记录队列长度为当前层大小，依次弹出访问并将子节点入队，收集一层结果。
+
+时间复杂度 O(n)：每个节点入队出队各一次。
+空间复杂度 O(n)：队列最多约 n/2 个节点（最后一层满二叉树）。

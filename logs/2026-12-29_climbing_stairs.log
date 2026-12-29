@@ -1,0 +1,10 @@
+date: 2026-12-29
+problem: climbing_stairs
+model: default
+source: automation
+status: finished
+
+解法：dp[i] = dp[i-1] + dp[i-2]，即爬到第 i 阶的方法数为两种上一步之和（斐波那契）。
+
+时间复杂度 O(n)：填充 dp 数组。
+空间复杂度 O(n)：dp 数组；可压缩为 O(1) 两个变量。
