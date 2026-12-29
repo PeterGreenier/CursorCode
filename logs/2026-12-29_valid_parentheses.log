@@ -1,0 +1,10 @@
+date: 2026-12-29
+problem: valid_parentheses
+model: default
+source: automation
+status: finished
+
+解法：栈维护未闭合的左括号；遇右括号检查栈顶是否配对，遍历结束栈须为空。
+
+时间复杂度 O(n)：每个字符入栈或出栈至多一次。
+空间复杂度 O(n)：栈深度最坏为 n。

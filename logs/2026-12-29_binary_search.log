@@ -1,0 +1,10 @@
+date: 2026-12-29
+problem: binary_search
+model: default
+source: automation
+status: finished
+
+解法：闭区间 [left, right] 二分，mid 与 target 比较后收缩一边，直至找到或区间为空返回 -1。
+
+时间复杂度 O(log n)：每步区间减半。
+空间复杂度 O(1)：迭代实现无递归栈。
