@@ -1,0 +1,9 @@
+date: 2026-12-31
+problem: level_order_traversal
+model: default
+source: automation
+status: finished
+
+解题说明：BFS 按层收集。
+时间复杂度 O(n)，空间 O(n)。
+已通过 solutions/level_order_traversal.py 内 if __name__ == "__main__" 测试。

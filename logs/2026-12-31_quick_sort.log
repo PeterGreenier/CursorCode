@@ -1,0 +1,9 @@
+date: 2026-12-31
+problem: quick_sort
+model: default
+source: automation
+status: finished
+
+解题说明：原地 partition 递归。
+平均 O(n log n)，空间 O(log n) 栈。
+已通过 solutions/quick_sort.py 内 if __name__ == "__main__" 测试。
