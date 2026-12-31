@@ -1,0 +1,9 @@
+date: 2026-12-31
+problem: binary_search
+model: default
+source: automation
+status: finished
+
+解题说明：闭区间二分。
+时间复杂度 O(log n)，空间 O(1)。
+已通过 solutions/binary_search.py 内 if __name__ == "__main__" 测试。
