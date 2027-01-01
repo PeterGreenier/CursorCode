@@ -1,0 +1,114 @@
+{
+  "runs": [
+    {
+      "date": "2027-01-01",
+      "problem_id": "valid_parentheses",
+      "title": "有效的括号",
+      "model": "default",
+      "source": "automation",
+      "status": "finished",
+      "started_at": "2027-01-01T10:02:00+00:00",
+      "finished_at": "2027-01-01T10:07:00+00:00",
+      "log_file": "logs/2027-01-01_valid_parentheses.log"
+    },
+    {
+      "date": "2027-01-01",
+      "problem_id": "binary_search",
+      "title": "二分查找",
+      "model": "default",
+      "source": "automation",
+      "status": "finished",
+      "started_at": "2027-01-01T10:10:00+00:00",
+      "finished_at": "2027-01-01T10:15:00+00:00",
+      "log_file": "logs/2027-01-01_binary_search.log"
+    },
+    {
+      "date": "2027-01-01",
+      "problem_id": "merge_sorted_arrays",
+      "title": "合并两个有序数组",
+      "model": "default",
+      "source": "automation",
+      "status": "finished",
+      "started_at": "2027-01-01T10:18:00+00:00",
+      "finished_at": "2027-01-01T10:23:00+00:00",
+      "log_file": "logs/2027-01-01_merge_sorted_arrays.log"
+    },
+    {
+      "date": "2027-01-01",
+      "problem_id": "max_subarray",
+      "title": "最大子数组和",
+      "model": "default",
+      "source": "automation",
+      "status": "finished",
+      "started_at": "2027-01-01T10:26:00+00:00",
+      "finished_at": "2027-01-01T10:31:00+00:00",
+      "log_file": "logs/2027-01-01_max_subarray.log"
+    },
+    {
+      "date": "2027-01-01",
+      "problem_id": "climbing_stairs",
+      "title": "爬楼梯",
+      "model": "default",
+      "source": "automation",
+      "status": "finished",
+      "started_at": "2027-01-01T10:34:00+00:00",
+      "finished_at": "2027-01-01T10:39:00+00:00",
+      "log_file": "logs/2027-01-01_climbing_stairs.log"
+    },
+    {
+      "date": "2027-01-01",
+      "problem_id": "longest_substring",
+      "title": "无重复字符的最长子串",
+      "model": "default",
+      "source": "automation",
+      "status": "finished",
+      "started_at": "2027-01-01T10:42:00+00:00",
+      "finished_at": "2027-01-01T10:47:00+00:00",
+      "log_file": "logs/2027-01-01_longest_substring.log"
+    },
+    {
+      "date": "2027-01-01",
+      "problem_id": "level_order_traversal",
+      "title": "二叉树的层序遍历",
+      "model": "default",
+      "source": "automation",
+      "status": "finished",
+      "started_at": "2027-01-01T10:50:00+00:00",
+      "finished_at": "2027-01-01T10:55:00+00:00",
+      "log_file": "logs/2027-01-01_level_order_traversal.log"
+    },
+    {
+      "date": "2027-01-01",
+      "problem_id": "coin_change",
+      "title": "零钱兑换",
+      "model": "default",
+      "source": "automation",
+      "status": "finished",
+      "started_at": "2027-01-01T10:58:00+00:00",
+      "finished_at": "2027-01-01T11:03:00+00:00",
+      "log_file": "logs/2027-01-01_coin_change.log"
+    },
+    {
+      "date": "2027-01-01",
+      "problem_id": "quick_sort",
+      "title": "快速排序",
+      "model": "default",
+      "source": "automation",
+      "status": "finished",
+      "started_at": "2027-01-01T11:06:00+00:00",
+      "finished_at": "2027-01-01T11:11:00+00:00",
+      "log_file": "logs/2027-01-01_quick_sort.log"
+    },
+    {
+      "date": "2027-01-01",
+      "problem_id": "lru_cache",
+      "title": "LRU 缓存",
+      "model": "default",
+      "source": "automation",
+      "status": "finished",
+      "started_at": "2027-01-01T11:14:00+00:00",
+      "finished_at": "2027-01-01T11:19:00+00:00",
+      "log_file": "logs/2027-01-01_lru_cache.log"
+    }
+  ]
+}

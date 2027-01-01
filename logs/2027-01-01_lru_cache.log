@@ -1,0 +1,7 @@
+date: 2027-01-01
+problem: lru_cache
+model: default
+source: automation
+status: finished
+
+OrderedDict 维护访问顺序。get/put 均摊 O(1)。
