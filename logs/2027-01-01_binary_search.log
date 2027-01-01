@@ -1,0 +1,7 @@
+date: 2027-01-01
+problem: binary_search
+model: default
+source: automation
+status: finished
+
+每次排除一半区间。时间 O(log n)，空间 O(1)。

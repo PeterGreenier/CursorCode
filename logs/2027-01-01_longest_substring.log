@@ -1,0 +1,7 @@
+date: 2027-01-01
+problem: longest_substring
+model: default
+source: automation
+status: finished
+
+滑动窗口 + 哈希记录上次出现位置。时间 O(n)，空间 O(字符集)。
