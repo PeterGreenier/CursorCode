@@ -1,0 +1,18 @@
+date: 2027-01-02
+problem: max_subarray
+model: default
+source: automation
+status: finished
+
+题目：LeetCode 53 最大子数组和（Kadane 算法）。
+
+实现要点：
+- current_sum 表示以当前元素结尾的最大子数组和；
+- 每步：current_sum = max(nums[i], current_sum + nums[i])（重新开始或延伸）；
+- max_sum 记录遍历过程中的全局最优。
+
+复杂度：
+- 时间 O(n)，单次线性扫描；
+- 空间 O(1)。
+
+本地测试：正负混合、全正、全负、前缀为负需丢弃、大负数夹在正数之间等用例通过。
