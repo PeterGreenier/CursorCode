@@ -1,0 +1,18 @@
+date: 2027-01-02
+problem: binary_search
+model: default
+source: automation
+status: finished
+
+题目：二分查找。在有序数组中用闭区间 [left, right] 维护搜索范围，每次取中点 mid 与 target 比较并收缩边界。
+
+实现要点：
+- 循环条件 left <= right，保证区间非空时才继续；
+- mid = left + (right - left) // 2，避免加法溢出；
+- 相等返回 mid；nums[mid] < target 则 left = mid + 1，否则 right = mid - 1。
+
+复杂度：
+- 时间 O(log n)，每次将搜索区间减半；
+- 空间 O(1)，仅使用常数个指针变量。
+
+本地测试：空数组、单元素、首尾命中/未命中、两元素等边界用例均已通过。
